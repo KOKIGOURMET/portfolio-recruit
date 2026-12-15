@@ -165,7 +165,8 @@
     if (e.key === 'Escape' && nav.classList.contains('is-open')) setNav(false);
   });
 
-  /* ---------- 5. GSAP + ScrollTrigger ---------- */
+  /* ---------- 5. GSAP + ScrollTrigger ----------
+     LP構成：① Hero → ② 導入（Problem & Solution）→ ③ Value → ④ 経歴・Works（証拠）→ ⑤ Skills / About / Closing */
   // CDN読み込みに失敗した場合やモーション軽減設定時は、静的表示のままにする
   if (!window.gsap || !window.ScrollTrigger || prefersReducedMotion) return;
 
@@ -210,6 +211,8 @@
 
   /* グループ単位で順番に表示 */
   [
+    ['.problem__list', '.problem-item'],
+    ['.value-grid', '.value-card'],
     ['.skills-grid', '[data-reveal-item]'],
     ['.process', '[data-reveal-item]'],
     ['.works-index ol', 'li'],

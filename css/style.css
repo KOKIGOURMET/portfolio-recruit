@@ -1175,3 +1175,291 @@ body.is-locked { overflow: hidden; }
   .lightbox__prev { left: calc(50% - 3.5rem); }
   .lightbox__next { right: calc(50% - 3.5rem); }
 }
+
+/* ==========================================================================
+   5ステップ LP 構成（Problem & Solution / Value / Proof / Closing）
+   ========================================================================== */
+.hero__sub { max-width: 46em; }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-md);
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+  line-height: 1.2;
+}
+.eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--color-accent); }
+
+.section-lead {
+  margin-top: calc(clamp(3rem, 6vw, 4.5rem) * -0.5);
+  margin-bottom: clamp(3rem, 6vw, 4.5rem);
+  max-width: 46em;
+  font-size: 0.9375rem;
+  color: var(--color-text-sub);
+}
+
+/* ---------- ② Problem & Solution ---------- */
+.problem { background: var(--color-card); border-top: 1px solid var(--color-border); }
+.problem__hook {
+  margin-top: 1.25rem;
+  font-size: clamp(1.375rem, 1.05rem + 1.4vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+.problem__lead {
+  margin-top: 1.25rem;
+  font-size: var(--fs-base);
+  color: var(--color-text-sub);
+}
+
+.problem__list {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--color-border);
+  border: 1px solid var(--color-border);
+}
+.problem-item {
+  background: var(--color-bg);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+.problem-item__no {
+  display: block;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.2em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+.problem-item__text {
+  margin-top: 0.85rem;
+  font-size: var(--fs-base);
+  line-height: 1.85;
+  color: var(--color-text-sub);
+}
+.problem-item__text strong { color: var(--color-text); font-weight: 500; }
+
+.bridge {
+  position: relative;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  padding-top: clamp(4rem, 7vw, 5rem);
+  text-align: center;
+}
+.bridge__line {
+  position: absolute;
+  top: 0; left: 50%;
+  width: 1px;
+  height: clamp(3rem, 5vw, 4rem);
+  background: linear-gradient(var(--color-border), var(--color-accent));
+}
+.bridge__line::after {
+  content: "";
+  position: absolute;
+  bottom: -3px; left: -3px;
+  width: 7px; height: 7px;
+  border-right: 1px solid var(--color-accent);
+  border-bottom: 1px solid var(--color-accent);
+  transform: rotate(45deg);
+}
+.bridge .eyebrow { justify-content: center; }
+.bridge__copy {
+  margin-top: 1.25rem;
+  font-size: clamp(1.125rem, 0.95rem + 0.9vw, 1.625rem);
+  font-weight: 500;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+}
+.bridge__copy em {
+  font-style: normal;
+  background: linear-gradient(transparent 68%, var(--color-accent-soft) 68%);
+}
+
+/* ---------- ③ Value Proposition ---------- */
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.value-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  transition: border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.value-card::before {
+  content: "";
+  position: absolute;
+  top: -1px; left: -1px;
+  width: 48px; height: 2px;
+  background: var(--color-accent);
+  transition: width 0.6s var(--ease);
+}
+.value-card:hover { border-color: rgba(154, 123, 79, 0.45); box-shadow: 0 12px 40px rgba(24, 24, 27, 0.05); }
+.value-card:hover::before { width: calc(100% + 2px); }
+
+.value-card__no { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.value-card__no .num {
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  line-height: 1;
+  color: var(--color-accent);
+}
+.value-card__tag {
+  font-family: var(--font-num);
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-sub);
+}
+.value-card__title {
+  margin-top: 1.5rem;
+  font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+}
+.value-card__text {
+  margin-top: 1rem;
+  font-size: var(--fs-sm);
+  color: var(--color-text-sub);
+  line-height: 1.9;
+}
+.value-card__proof {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+}
+.value-card__proof li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 0.9rem;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-accent);
+}
+.value-card__proof span { font-size: 0.6875rem; color: var(--color-text-sub); letter-spacing: 0.04em; line-height: 1.5; }
+.value-card__proof strong { font-size: var(--fs-base); font-weight: 500; line-height: 1.4; }
+.value-card__proof strong.num { font-size: 1.375rem; font-weight: 400; }
+.value-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  font-size: var(--fs-xs);
+  color: var(--color-accent);
+  letter-spacing: 0.06em;
+}
+.value-card__link span { transition: transform 0.4s var(--ease); }
+.value-card__link:hover span { transform: translateY(3px); }
+
+/* ---------- ④ Timeline → Works リンク ---------- */
+.timeline__links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.timeline__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(154, 123, 79, 0.45);
+  background: var(--color-card);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  transition: background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s;
+}
+.timeline__link span:first-of-type { color: var(--color-accent); transition: color 0.3s; }
+.timeline__link span[aria-hidden] { color: var(--color-accent); transition: transform 0.4s var(--ease), color 0.3s; }
+.timeline__link:hover { background: var(--color-text); border-color: var(--color-text); color: var(--color-card); }
+.timeline__link:hover span { color: #C5A880 !important; }
+.timeline__link:hover span[aria-hidden] { transform: translateY(2px); }
+
+/* ---------- ⑤ Closing ---------- */
+.closing { padding-top: 0; background: var(--color-card); }
+.closing__inner {
+  position: relative;
+  padding: clamp(3rem, 7vw, 5.5rem) clamp(1.5rem, 6vw, 5rem);
+  text-align: center;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+.closing__inner::before,
+.closing__inner::after {
+  content: "";
+  position: absolute;
+  width: 28px; height: 28px;
+  border-color: var(--color-accent);
+  border-style: solid;
+}
+.closing__inner::before { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
+.closing__inner::after { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+.closing .eyebrow { justify-content: center; }
+.closing__title {
+  margin-top: 1.5rem;
+  font-size: clamp(1.375rem, 1.05rem + 1.4vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+.closing__text {
+  margin: 1.75rem auto 0;
+  max-width: 44em;
+  font-size: 0.9375rem;
+  color: var(--color-text-sub);
+  line-height: 2;
+}
+.closing__sign {
+  margin-top: 2.25rem;
+  font-size: var(--fs-md);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+}
+.closing__sign span {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  color: var(--color-accent);
+  letter-spacing: 0.12em;
+}
+.closing__note {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+  font-size: var(--fs-xs);
+  color: var(--color-text-sub);
+}
+
+/* About は Closing と同じ白背景で連続させる */
+.about { padding-bottom: clamp(4rem, 8vw, 6rem); }
+
+@media (max-width: 1023px) {
+  .value-grid { grid-template-columns: 1fr; max-width: 640px; }
+  .problem__list { grid-template-columns: 1fr; }
+}
+@media (max-width: 899px) {
+  .global-nav .en { font-size: 0.85em; }
+}
+@media (max-width: 599px) {
+  .bridge { text-align: left; }
+  .bridge__line { left: 0; }
+  .bridge .eyebrow { justify-content: flex-start; }
+  .closing__inner { text-align: left; }
+  .closing .eyebrow { justify-content: flex-start; }
+  .closing__text { margin-left: 0; }
+}
+
+/* 同色背景が続く Value → 経歴 の余白を詰める */
+.value { padding-bottom: clamp(2rem, 4vw, 3rem); }
+@media (max-width: 599px) {
+  .section-head { column-gap: 0.9rem; }
+  .section-head__ja { font-size: 1.5rem; }
+}
