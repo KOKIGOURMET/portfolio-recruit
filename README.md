@@ -1,6 +1,8 @@
 # KOKI NAKAJIMA — Portfolio
 
-**データとAIで、事業を伸ばす。**
+**最適解を導き、事業の売上に道筋を。**
+
+🔗 **公開URL**：https://kokigourmet.github.io/portfolio-recruit/
 
 中嶋 浩希（Koki Nakajima）の転職活動用ポートフォリオサイトです。
 EC・デジタルマーケティング／法人営業・新規事業立ち上げの実績を、ビジュアルと数字で直感的に伝えることを目的としています。
@@ -14,7 +16,7 @@ EC・デジタルマーケティング／法人営業・新規事業立ち上げ
 
 | ページ | 内容 |
 | --- | --- |
-| `index.html` | トップLP。Hero → Key Metrics → 課題と解決 → 実現できること → 経歴・実績 → プロフィール・スキル の流れで構成 |
+| `index.html` | トップページ。Hero → Key Metrics → Philosophy → Approach → 経歴・実績 → プロフィール・スキル → Closing の流れで構成 |
 | `work-matsumaru.html` | 食品EC「松丸産直デパート」のマーケティング全般（Shopify移行・SNS・LP改修・AI×SEO・メルマガCRM） |
 | `work-tdv.html` | オーダースーツ事業「Tailleur De Vie」の立ち上げ |
 | `work-bondlove.html` | 高単価ジュエリーのSNS運用代行（株式会社Bond Love） |
@@ -25,7 +27,8 @@ EC・デジタルマーケティング／法人営業・新規事業立ち上げ
 
 ## 主な特徴
 
-- **ビジュアル主体のLP設計**：トップページは本文の文字量を旧構成比で約70%削減し、長文と大量の写真は詳細ページへ分離
+- **経営層・意思決定者向けの静かなデザイン**：明朝体の見出し、白 × エグゼクティブネイビー × 真鍮ゴールド、角丸を使わない直線と1px罫線で構成
+- **思想から実績へつながる構成**：Philosophy（問い）→ Approach（提供価値）→ 経歴・実績（証拠）の順に、数値の重複なく展開。長文と大量の写真は詳細ページへ分離
 - **数値の性質に合わせたデータビジュアライゼーション**（ライブラリ不使用・インラインSVG＋CSS）
   | 数値の性質 | 表現 | 例 |
   | --- | --- | --- |
@@ -44,21 +47,26 @@ EC・デジタルマーケティング／法人営業・新規事業立ち上げ
 - **スクリプト**：Vanilla JavaScript（フレームワーク・ビルド工程なし）
 - **アニメーション**：GSAP 3 + ScrollTrigger（CDN）
 - **チャート**：インラインSVG＋CSS（外部チャートライブラリなし）
-- **フォント**：Noto Sans JP / Cormorant Garamond / Inter（Google Fonts）
-- **ホスティング**：GitHub Pages（静的サイト）
+- **フォント**：Shippori Mincho / Noto Sans JP / Cormorant Garamond / Inter（Google Fonts）
+- **ホスティング**：GitHub Pages（静的サイト）— https://kokigourmet.github.io/portfolio-recruit/
 - **対応環境**：PC（1440px）・タブレット（768px）・SP（375px）で横スクロールなしを検証済み
 
 ### デザインシステム
 
-「Editorial Luxury × Tech」— ミシュラン・ジュエリー・オーダースーツで培った審美眼と、データ・生成AIの知性を表現。
+戦略マーケティングファームのような、経営層・意思決定者に向けた静かで格調高いトーン。装飾を引き算し、余白・写真・1px罫線で品格を表現しています。
 
-| 用途 | カラー |
+| 用途 | 指定 |
 | --- | --- |
-| ベース背景 | `#F8F7F4` |
-| テキスト／ダーク帯 | `#18181B` |
-| アクセント（シャンパンゴールド） | `#9A7B4F` |
+| ベース白 ／ セクション切替 | `#FFFFFF` ／ `#F6F6F4` |
+| エグゼクティブネイビー（帯・ボタン） | `#121926` |
+| 本文 ／ サブテキスト | `#1C1F26` ／ `#5A606E` |
+| アクセント（真鍮ゴールド） | `#9A7D4E` |
+| 罫線 | `1px solid #E2E0DA` |
 | チャート：基準 ／ 成果 ／ 強調 | `#D8D6D0` ／ `#121926` ／ `#9A7D4E` |
-| リメイクLP | `#0F1012` × `#C5A880` |
+| 見出し書体 | Shippori Mincho（500 / 600、字間 0.06〜0.08em） |
+| 本文 ／ 欧文ラベル・数値 | Noto Sans JP ／ Cormorant Garamond・Inter |
+| 角丸 | 0px（カード・写真・ボタン・バッジ） |
+| リメイクLP（`suit-lp.html`） | `#0F1012` × `#C5A880`（ダークラグジュアリー） |
 
 ## 開発手法
 
@@ -77,6 +85,7 @@ EC・デジタルマーケティング／法人営業・新規事業立ち上げ
 | Phase 3 | GSAPアニメーション・ライトボックス、LP構成へのリファクタリング（詳細ページ分離・データビジュアライゼーション） |
 | Phase 4 | リメイク版LP（`suit-lp.html`）と相互リンク |
 | Phase 5 | メタ情報・ファビコン・リンク／画像パス・レスポンシブの最終検証 |
+| Brush-up | 経営層向けデザインへの刷新（明朝体・ネイビー・1px罫線）、Philosophy / Approach の新設 |
 
 ## ディレクトリ構成
 
@@ -101,7 +110,7 @@ EC・デジタルマーケティング／法人営業・新規事業立ち上げ
 
 ## ローカルでの閲覧
 
-ビルド不要の静的サイトです。リポジトリをクローンし、`index.html` をブラウザで開くと閲覧できます。
+公開版は https://kokigourmet.github.io/portfolio-recruit/ から閲覧できます。ビルド不要の静的サイトのため、ローカルではリポジトリをクローンして `index.html` をブラウザで開くだけで表示できます。
 
 ```bash
 git clone https://github.com/KOKIGOURMET/portfolio-recruit.git
