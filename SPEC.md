@@ -182,14 +182,17 @@
 
 ## 5. `suit-lp.html`（Tailleur De Vie リメイクLP）仕様
 - **目的**：当時のサーバー閉鎖に伴い、手元の写真素材を用いて「Editorial Luxury」な世界観で再構築したブランドLP
+- **相互リンク**：`work-tdv.html` の「リメイク版LPを見る」→ `suit-lp.html`、`suit-lp.html` のヘッダー・フッター → `work-tdv.html`（フッターにはトップ `index.html` への導線も配置）
 - **ヘッダー**：左上に「← 実績詳細へ戻る（`work-tdv.html`）」固定リンク、右上に `REMAKE ARCHIVE` バッジ
-- **デザイン**：ディープチャコール（`#0F1012`）× シャンパンゴールド（`#C5A880`）× オフホワイト文字
+- **デザイン**：ディープチャコール（`#0F1012`）× シャンパンゴールド（`#C5A880`）× オフホワイト文字（専用CSS `css/suit-lp.css`）
+- **文言の方針**：実績本文・仕様書にある事実のみで構成し、実在しない価格・商品・注文フォームは掲載しない
 - **セクション構成**：
-  1. Hero：ブランド名 `Tailleur De Vie` ＋「人生を仕立てる、一着。」＋宣材写真（`assets/images/profile/profile_suit.jpg`）
-  2. Craftsmanship：直接提携した縫製工場・生地メーカーの写真4枚（`tdv_01`〜`tdv_04`）
-  3. Lineup & Order Shoes：オーダースーツ（39,800〜400,000円）＋パティーヌ・オーダーシューズ写真3枚（`tdv_05`〜`tdv_07`）
-  4. Client Archive：納品事例・お客様との2ショット2枚（`tdv_08`〜`tdv_09`）
-  5. Footer：実績詳細（`work-tdv.html`）・トップ（`index.html`）へ戻るボタン＋`noindex`注記
+  1. Hero：`Made to Measure` ＋ ブランド名 `Tailleur De Vie` ＋「人生を仕立てる、一着。」＋宣材写真（`assets/images/profile/profile_suit.jpg`）
+  2. Craftsmanship：縫製工場・生地メーカーとの直接提携と採寸研修＋写真4枚（`tdv_01`〜`tdv_04`）
+  3. Lineup & Order Shoes：オーダースーツ（¥39,800〜400,000）・オーダーシャツ（セット提案）・パティーヌ・オーダーシューズ＋写真3枚（`tdv_05`〜`tdv_07`）
+  4. Client Archive：新宿・六本木エリアの接客・サービス業のお客様への納品事例2枚（`tdv_08`〜`tdv_09`）
+  5. Footer：実績詳細・トップへ戻るボタン＋リメイク版である旨と `noindex` の注記
+- **機能**：全写真をクリックでライトボックス拡大、GSAP ScrollTrigger のフェードイン演出（`js/main.js` を共通利用）
 
 ## 6. 開発・Git運用ルール（Claude Code向け）
 以下のフェーズごとに実装と動作確認を行い、**各フェーズ完了ごとに日本語の明確なコミットメッセージで `git commit` を行うこと**。
