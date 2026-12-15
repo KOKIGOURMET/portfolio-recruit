@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>中嶋 浩希｜PORTFOLIO</title>
+  <meta name="description" content="中嶋 浩希（Koki Nakajima）の転職活動用ポートフォリオ。EC・デジタルマーケティング／法人営業・新規事業立ち上げの実績。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="top">
+    <div class="site-header__inner container">
+      <a href="#top" class="logo" aria-label="ページトップへ">
+        <span class="logo__main">KOKI NAKAJIMA</span>
+        <span class="logo__sub">中嶋 浩希｜PORTFOLIO</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="global-nav" id="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="global-nav__list">
+          <li><a href="#career">経歴<span class="en">Career</span></a></li>
+          <li><a href="#works">制作実績<span class="en">Works</span></a></li>
+          <li><a href="#skills">スキル<span class="en">Skills</span></a></li>
+          <li><a href="#about">本サイトについて<span class="en">About</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== ① Hero ===================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero__head">
+          <p class="hero__eyebrow"><span class="num">PORTFOLIO</span>2026</p>
+          <h1 class="hero__name" id="hero-name">
+            中嶋 浩希
+            <span class="hero__name-en">KOKI NAKAJIMA</span>
+          </h1>
+          <p class="hero__catch">データに基づく仮説検証と、<br class="br-sp">生成AIによる仕組み化で<br>事業を伸ばす</p>
+          <p class="hero__sub">EC・デジタルマーケティング／法人営業・新規事業立ち上げ</p>
+        </div>
+
+        <ul class="kpi-grid" aria-label="主要KPIハイライト">
+          <li class="kpi-card">
+            <span class="kpi-card__index">01</span>
+            <p class="kpi-card__value"><small>最大</small><span class="num">9,872</span><small>名</small></p>
+            <p class="kpi-card__label">Instagramフォロワー拡大</p>
+            <p class="kpi-card__note">約700名 → 初月3,000名 → 俳優起用企画</p>
+          </li>
+          <li class="kpi-card">
+            <span class="kpi-card__index">02</span>
+            <p class="kpi-card__value"><small>約</small><span class="num">5</span><small>倍</small></p>
+            <p class="kpi-card__label">商品LP 購入手続き到達率</p>
+            <p class="kpi-card__note">0.33% → 1.59%・広告経由初成約9件</p>
+          </li>
+          <li class="kpi-card">
+            <span class="kpi-card__index">03</span>
+            <p class="kpi-card__value"><span class="num">89</span><small>%時短 /</small> <span class="num">4</span><small>倍</small></p>
+            <p class="kpi-card__label">生成AI × SEO 仕組み化</p>
+            <p class="kpi-card__note">3時間 → 20分・3か月で検索流入4倍</p>
+          </li>
+          <li class="kpi-card">
+            <span class="kpi-card__index">04</span>
+            <p class="kpi-card__value"><small>年商</small><span class="num">1,452</span><small>万円</small></p>
+            <p class="kpi-card__label">清掃事業 0→1 立ち上げ</p>
+            <p class="kpi-card__note">大手3社提携・2名 → 6名体制</p>
+          </li>
+        </ul>
+      </div>
+      <a href="#career" class="hero__scroll" aria-label="経歴セクションへ"><span>SCROLL</span></a>
+    </section>
+
+    <!-- ===================== ② Profile & Career ===================== -->
+    <section class="section career" id="career" aria-labelledby="career-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-head__num">01</span>
+          <p class="section-head__en">Profile &amp; Career</p>
+          <h2 class="section-head__ja" id="career-title">経歴</h2>
+        </header>
+
+        <div class="career__layout">
+          <!-- 基本情報カード -->
+          <aside class="profile-card card">
+            <figure class="profile-card__photo">
+              <img src="assets/images/profile/profile_suit.jpg" alt="中嶋 浩希のプロフィール写真" width="1038" height="1556" loading="lazy">
+            </figure>
+            <div class="profile-card__body">
+              <p class="profile-card__name">中嶋 浩希<span>Koki Nakajima</span></p>
+              <dl class="profile-card__info">
+                <div><dt>生年月日</dt><dd>1999年8月2日</dd></div>
+                <div><dt>出身</dt><dd>千葉県船橋市</dd></div>
+              </dl>
+            </div>
+          </aside>
+
+          <!-- 経歴タイムライン（GSAP ScrollTrigger演出は Phase 3 で実装） -->
+          <div class="timeline" data-timeline>
+            <div class="timeline__line" aria-hidden="true"><span class="timeline__progress" data-timeline-progress></span></div>
+            <ol class="timeline__list">
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2018–2020</p>
+                <h3 class="timeline__title">料理人修業・渡仏</h3>
+                <p class="timeline__text">エコール辻東京 → 辻調グループフランス校を卒業後、仏リヨン郊外のミシュラン一つ星「La Rotonde」にて魚部門のスタージュに従事。仕入れ・調理・メニュー開発まで一貫して担当。</p>
+              </li>
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2020–2021</p>
+                <h3 class="timeline__title">株式会社オドス・アンド・コ</h3>
+                <p class="timeline__text">一つ星フレンチ「CHEZ OLIVIER」にて高単価接客に従事。属人化していた業務を標準化するため、業務マニュアル・サービスチェックリストを自主作成。</p>
+              </li>
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2021–2023</p>
+                <h3 class="timeline__title">個人事業主（複数事業・業務委託）</h3>
+                <p class="timeline__text">出張料理の自社運営（予約5倍）、社会人スクール営業代行（売上目標200%達成）、ジュエリーSNS運用代行（リーチ15倍・雑誌掲載）、清掃事業0→1立ち上げ（年商1,452万円・大手3社提携）を推進。</p>
+              </li>
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2023–2024</p>
+                <h3 class="timeline__title">ASPLEAD株式会社</h3>
+                <p class="timeline__text">リフォーム事業部にて一都三県の不動産会社向け新規開拓（70%）・大手3社（ツクルバ・東急リバブル・東宝ハウス）への企画提案（30%）・施工管理を兼務。営業利益率35%（目標達成率100%）を継続維持。</p>
+              </li>
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2024–2025</p>
+                <h3 class="timeline__title">個人事業主（Tailleur De Vie）</h3>
+                <p class="timeline__text">縫製工場・生地メーカーとの仕入れ構築から開業。LP制作・Meta広告運用と新宿・六本木での訪問営業を組み合わせ、30万円スーツ＋シャツセットを月3名（月商約90万円規模）へ安定販売。</p>
+              </li>
+              <li class="timeline__item" data-timeline-item>
+                <p class="timeline__period num">2024–現在</p>
+                <h3 class="timeline__title">株式会社プラナコーポレーション東京</h3>
+                <p class="timeline__text">食品EC「松丸産直デパート」のマーケティング全般をほぼ1名で推進。Shopify移行、SNS拡大（最大9,872名）、LP改修（到達率約5倍）、生成AI×SEO仕組み化（89%時短・流入約4倍）を実現。</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ③ Works（Phase 2 で実装） ===================== -->
+    <section class="section works" id="works" aria-label="制作実績"></section>
+
+    <!-- ===================== ④ Skills / About（Phase 3 で実装） ===================== -->
+    <section class="section skills" id="skills" aria-label="スキル"></section>
+    <section class="section about" id="about" aria-label="本サイトについて"></section>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
