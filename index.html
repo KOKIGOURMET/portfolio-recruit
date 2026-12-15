@@ -105,7 +105,7 @@
             </div>
           </aside>
 
-          <!-- 経歴タイムライン（GSAP ScrollTrigger演出は Phase 3 で実装） -->
+          <!-- 経歴タイムライン（GSAP ScrollTrigger：スクロール連動で縦ラインが伸び、各フェーズを順次ハイライト） -->
           <div class="timeline" data-timeline>
             <div class="timeline__line" aria-hidden="true"><span class="timeline__progress" data-timeline-progress></span></div>
             <ol class="timeline__list">
@@ -544,11 +544,134 @@
       </div>
     </section>
 
-    <!-- ===================== ④ Skills / About（Phase 3 で実装） ===================== -->
-    <section class="section skills" id="skills" aria-label="スキル"></section>
-    <section class="section about" id="about" aria-label="本サイトについて"></section>
+    <!-- ===================== ④ Skills ===================== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">03</span>
+          <p class="section-head__en">Skills</p>
+          <h2 class="section-head__ja" id="skills-title">スキル</h2>
+        </header>
+
+        <div class="skills-grid">
+          <section class="skill-card card" data-reveal-item>
+            <p class="skill-card__no num">01</p>
+            <h3 class="skill-card__title">EC・分析・広告</h3>
+            <p class="skill-card__en">E-Commerce / Analytics / Ads</p>
+            <ul class="skill-card__list">
+              <li>Shopify</li><li>GA4</li><li>Google Search Console</li><li>Meta広告マネージャ</li><li>Instagram</li><li>Salesforce</li>
+            </ul>
+          </section>
+          <section class="skill-card card" data-reveal-item>
+            <p class="skill-card__no num">02</p>
+            <h3 class="skill-card__title">生成AI・開発</h3>
+            <p class="skill-card__en">Generative AI / Development</p>
+            <ul class="skill-card__list">
+              <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Claude Code</li><li>VS Code</li><li>WordPress</li><li>HTML・CSS</li><li>JavaScript</li><li>PHP</li><li>Ruby on Rails<small>（基礎）</small></li>
+            </ul>
+          </section>
+          <section class="skill-card card" data-reveal-item>
+            <p class="skill-card__no num">03</p>
+            <h3 class="skill-card__title">写真・動画・デザイン</h3>
+            <p class="skill-card__en">Photo / Video / Design</p>
+            <ul class="skill-card__list">
+              <li>Photoshop</li><li>Lightroom</li><li>DaVinci Resolve</li><li>Canva</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ⑤ About This Site ===================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">04</span>
+          <p class="section-head__en">About This Site</p>
+          <h2 class="section-head__ja" id="about-title">本サイトについて</h2>
+        </header>
+
+        <div class="about__layout">
+          <div class="about__lead" data-reveal>
+            <p class="about__catch">このポートフォリオ自体が、<br><em>Claude Code × GitHub Pages</em> による<br class="br-pc">制作実績です。</p>
+            <p class="about__text">本サイトは、生成AI（Claude Code）を開発パートナーとして、要件定義・設計・実装・公開までを一貫して自ら制作しました。仕様書（SPEC.md）でゴールと要件を言語化し、フェーズごとに実装・動作確認・Gitコミットを重ねる進め方で、業務における「AIを使った仕組み化」と同じプロセスを実践しています。</p>
+          </div>
+
+          <ol class="process">
+            <li class="process__step" data-reveal-item>
+              <span class="process__no num">01</span>
+              <h3 class="process__title">要件定義</h3>
+              <p class="process__text">採用担当者に伝えるべき実績・KPIを整理し、仕様書（SPEC.md）に要件を言語化</p>
+            </li>
+            <li class="process__step" data-reveal-item>
+              <span class="process__no num">02</span>
+              <h3 class="process__title">設計</h3>
+              <p class="process__text">「Editorial Luxury × Tech」のコンセプトでカラー・タイポグラフィ・情報構造を設計</p>
+            </li>
+            <li class="process__step" data-reveal-item>
+              <span class="process__no num">03</span>
+              <h3 class="process__title">実装</h3>
+              <p class="process__text">Claude Code と協働し、HTML / CSS / Vanilla JS / GSAP でフェーズ単位に実装・検証</p>
+            </li>
+            <li class="process__step" data-reveal-item>
+              <span class="process__no num">04</span>
+              <h3 class="process__title">公開・運用</h3>
+              <p class="process__text">Gitでフェーズごとに変更履歴を管理し、GitHub Pages で静的サイトとして公開</p>
+            </li>
+          </ol>
+        </div>
+
+        <dl class="stack" data-reveal>
+          <div><dt>AI Partner</dt><dd>Claude Code</dd></div>
+          <div><dt>Hosting</dt><dd>GitHub Pages</dd></div>
+          <div><dt>Markup / Style</dt><dd>HTML5 / CSS3（CSS Variables）</dd></div>
+          <div><dt>Script / Motion</dt><dd>Vanilla JavaScript / GSAP 3 + ScrollTrigger</dd></div>
+          <div><dt>Version Control</dt><dd>Git / GitHub</dd></div>
+        </dl>
+      </div>
+    </section>
   </main>
 
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="logo__main">KOKI NAKAJIMA</p>
+        <p class="logo__sub">中嶋 浩希｜PORTFOLIO</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+        <ul>
+          <li><a href="#career">経歴</a></li>
+          <li><a href="#works">制作実績</a></li>
+          <li><a href="#skills">スキル</a></li>
+          <li><a href="#about">本サイトについて</a></li>
+        </ul>
+      </nav>
+      <a href="#top" class="to-top" aria-label="ページの先頭へ戻る"><span aria-hidden="true">↑</span>PAGE TOP</a>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>本サイトは転職活動用のポートフォリオです（検索エンジン非掲載）。</p>
+      <p class="num">&copy; 2026 Koki Nakajima</p>
+    </div>
+  </footer>
+
+  <!-- ===================== Lightbox ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="画像の拡大表示" hidden>
+    <div class="lightbox__backdrop" data-lb-close></div>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption">
+        <span class="lightbox__text"></span>
+        <span class="lightbox__count num"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="閉じる" data-lb-close>✕</button>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="前の画像">←</button>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="次の画像">→</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
