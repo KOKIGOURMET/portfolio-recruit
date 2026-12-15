@@ -1,7 +1,8 @@
 /* ==========================================================================
    KOKI NAKAJIMA PORTFOLIO — main.js
-   Phase 1: ヘッダーのスクロール状態・SPナビゲーション
-   （GSAP / タブ切替 / ライトボックスは後続フェーズで追加）
+   - ヘッダーのスクロール状態・SPナビゲーション
+   - タブ切替（出張料理ギャラリー）
+   （GSAP / ライトボックスは Phase 3 で追加）
    ========================================================================== */
 (() => {
   'use strict';
@@ -35,5 +36,37 @@
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) setNav(false);
+  });
+
+  /* ---------- Tabs（WAI-ARIA Tabs パターン準拠） ---------- */
+  document.querySelectorAll('[data-tabs]').forEach((root) => {
+    const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
+
+    const select = (index, focus = false) => {
+      tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+        panels[i].hidden = !active;
+        panels[i].classList.toggle('is-entering', active);
+      });
+      if (focus) tabs[index].focus();
+      tabs[index].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    };
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(i));
+      tab.addEventListener('keydown', (e) => {
+        const keys = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+        if (!(e.key in keys)) return;
+        e.preventDefault();
+        select((keys[e.key] + tabs.length) % tabs.length, true);
+      });
+    });
+
+    panels.forEach((panel) => {
+      panel.addEventListener('animationend', () => panel.classList.remove('is-entering'));
+    });
   });
 })();
