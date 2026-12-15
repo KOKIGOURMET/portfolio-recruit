@@ -44,31 +44,79 @@
           <h1 class="hero__name" id="hero-name" data-hero>中嶋 浩希<span class="hero__name-en">KOKI NAKAJIMA</span></h1>
           <p class="hero__catch" data-hero>データとAIで、<br>事業を伸ばす。</p>
           <p class="hero__sub" data-hero>戦略・制作・AI仕組み化・法人営業を一気通貫で推進</p>
-
-          <ul class="hero-kpi" aria-label="主要実績">
-            <li class="hero-kpi__item" data-hero>
-              <p class="hero-kpi__value"><span class="num" data-count="9872">9,872</span><small>名</small></p>
-              <p class="hero-kpi__label">Instagram</p>
-            </li>
-            <li class="hero-kpi__item" data-hero>
-              <p class="hero-kpi__value"><small>約</small><span class="num" data-count="5">5</span><small>倍</small></p>
-              <p class="hero-kpi__label">LP到達率</p>
-            </li>
-            <li class="hero-kpi__item" data-hero>
-              <p class="hero-kpi__value"><span class="num" data-count="89">89</span><small>%時短</small></p>
-              <p class="hero-kpi__label">AI × SEO</p>
-            </li>
-            <li class="hero-kpi__item" data-hero>
-              <p class="hero-kpi__value"><span class="num" data-count="1452">1,452</span><small>万円</small></p>
-              <p class="hero-kpi__label">0→1 年商</p>
-            </li>
-          </ul>
         </div>
 
         <figure class="hero__visual">
           <img src="assets/images/profile/profile_suit.jpg" alt="ブラウンのスーツを着た中嶋 浩希" width="1038" height="1556" fetchpriority="high">
-          <figcaption class="hero__visual-cap num">Digital Marketer / Business Developer</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- ===================== KEY METRICS（数値の性質ごとに表現を使い分け） ===================== -->
+    <section class="key-metrics" aria-labelledby="metrics-title">
+      <div class="container">
+        <div class="key-metrics__head">
+          <h2 class="eyebrow" id="metrics-title">Key Metrics</h2>
+        </div>
+        <div class="metrics-grid">
+            <article class="metric" data-metric>
+              <p class="metric__label"><span class="num">01</span>生成AI × SEO 記事制作</p>
+              <p class="metric__main"><span class="num" data-count="89">89</span><small>%時短</small></p>
+              <p class="metric__sub">1記事 約20分</p>
+              <div class="metric__viz">
+                <div class="m-hbar" role="img" aria-label="従来 3時間（180分） から 導入後 20分 へ短縮">
+                  <div class="m-hbar__row"><p class="m-hbar__head"><span>従来</span><b>3時間（180分）</b></p><div class="m-hbar__track"><i style="--w:100%"></i></div></div>
+                  <div class="m-hbar__row m-hbar__row--after"><p class="m-hbar__head"><span>導入後</span><b>20分</b></p><div class="m-hbar__track"><i style="--w:11%"></i></div></div>
+                </div>
+              </div>
+              <p class="metric__note">検索流入 274 → 1,142セッション（3か月で約4倍）</p>
+            </article>
+            <article class="metric" data-metric>
+              <p class="metric__label"><span class="num">02</span>商品LP 購入手続き到達率</p>
+              <p class="metric__main"><small>約</small><span class="num" data-count="5">5</span><small>倍</small></p>
+              <p class="metric__sub">到達率 <b>1.59%</b></p>
+              <div class="metric__viz">
+                <div role="img" aria-label="改修前 0.33% から 改修後 1.59% へ">
+                  <div class="m-vbar">
+                    <div class="m-vbar__col"><span class="m-vbar__val">0.33%</span><span class="m-vbar__bar" style="--h:21%"></span></div>
+                    <span class="m-vbar__arrow" aria-hidden="true">↗</span>
+                    <div class="m-vbar__col m-vbar__col--after"><span class="m-vbar__val">1.59%</span><span class="m-vbar__bar" style="--h:100%"></span></div>
+                  </div>
+                  <p class="m-vbar__caps"><span>改修前</span><span></span><span>改修後</span></p>
+                </div>
+              </div>
+              <p class="metric__note">広告経由 未成約から初成約9件（CVR約2%水準）</p>
+            </article>
+            <article class="metric" data-metric>
+              <p class="metric__label"><span class="num">03</span>Instagram メディア化</p>
+              <p class="metric__main"><span class="num" data-count="9872">9,872</span><small>名</small></p>
+              <p class="metric__sub">開始時から <b>約14倍</b></p>
+              <div class="metric__viz">
+                <div class="m-spark" role="img" aria-label="フォロワー 700名 から 初月3,000名、最大9,872名へ">
+                  <svg class="m-spark__svg" viewBox="0 0 240 90" aria-hidden="true">
+                    <defs><linearGradient id="spark-ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121926" stop-opacity=".12"/><stop offset="1" stop-color="#121926" stop-opacity="0"/></linearGradient></defs>
+                    <line class="m-spark__base" x1="0" y1="84" x2="240" y2="84"/>
+                    <path class="m-spark__area" d="M8 78.8 C50 76.8 90 68.5 120 61.5 S200 24.0 232 10.0 L232 84 L8 84 Z" fill="url(#spark-ig)"/>
+                    <path class="m-spark__line" pathLength="1" d="M8 78.8 C50 76.8 90 68.5 120 61.5 S200 24.0 232 10.0"/>
+                    <circle class="m-spark__pt" cx="8" cy="78.8" r="3"/><circle class="m-spark__pt" cx="120" cy="61.5" r="3"/><circle class="m-spark__pt m-spark__pt--peak" cx="232" cy="10.0" r="4.5"/>
+                  </svg>
+                  <p class="m-spark__labels" style="--n:3"><span><b>700</b>開始</span><span><b>3,000</b>初月</span><span class="is-peak"><b>9,872</b>最大</span></p>
+                </div>
+              </div>
+              <p class="metric__note">俳優起用企画でフォロー率41%（料理動画比2倍以上）</p>
+            </article>
+            <article class="metric" data-metric>
+              <p class="metric__label"><span class="num">04</span>清掃事業 0→1 立ち上げ</p>
+              <p class="metric__main"><small>年商</small><span class="num" data-count="1452">1,452</span><small>万円</small></p>
+              <p class="metric__sub">受注 <b>15倍</b></p>
+              <div class="metric__viz">
+                <div class="m-step" role="img" aria-label="0社・2名 から 大手3社提携・6名体制へ">
+                  <div class="m-step__node"><span class="m-step__dot"></span><p class="m-step__text"><b>0社</b>2名</p></div><span class="m-step__link"></span><div class="m-step__node m-step__node--goal"><span class="m-step__dot"></span><p class="m-step__text"><b>大手3社提携</b>6名体制</p></div>
+                </div>
+              </div>
+              <p class="metric__note">顧客ゼロから開拓ルートを構築し月平均121万円</p>
+            </article>
+        </div>
       </div>
     </section>
 
@@ -123,9 +171,9 @@
             </figure>
             <div class="value-card__body">
               <p class="value-card__label"><span class="num">01</span>EC・SNSグロース</p>
-              <p class="value-card__num"><small>到達率</small><span class="num">5</span><small>倍</small><i>/</i><span class="num">9,872</span><small>名</small></p>
+              <p class="value-card__num"><span><small>到達率</small><span class="num">5</span><small>倍</small></span><span><span class="num">9,872</span><small>名</small></span></p>
               <h3 class="value-card__title">データ起点で「売れない原因」を特定・改善</h3>
-              <p class="value-card__note">購買データでターゲット再定義、広告〜LPを統一</p>
+              <p class="value-card__note">購買データでターゲットを再定義</p>
             </div>
           </article>
 
@@ -149,9 +197,9 @@
             </div>
             <div class="value-card__body">
               <p class="value-card__label"><span class="num">02</span>生成AI × 仕組み化</p>
-              <p class="value-card__num"><span class="num">89</span><small>%時短</small><i>/</i><small>流入</small><span class="num">4</span><small>倍</small></p>
+              <p class="value-card__num"><span><span class="num">89</span><small>%時短</small></span><span><small>流入</small><span class="num">4</span><small>倍</small></span></p>
               <h3 class="value-card__title">属人業務を「誰でも回る仕組み」へ変革</h3>
-              <p class="value-card__note">Claude Code活用でSEO記事制作を標準化</p>
+              <p class="value-card__note">SEO記事制作をAIで標準化</p>
             </div>
           </article>
 
@@ -161,9 +209,9 @@
             </figure>
             <div class="value-card__body">
               <p class="value-card__label"><span class="num">03</span>0→1推進・法人折衝</p>
-              <p class="value-card__num"><small>年商</small><span class="num">1,452</span><small>万</small><i>/</i><small>利益率</small><span class="num">35</span><small>%</small></p>
+              <p class="value-card__num"><span><small>年商</small><span class="num">1,452</span><small>万</small></span><span><small>利益率</small><span class="num">35</span><small>%</small></span></p>
               <h3 class="value-card__title">ハイブランド審美眼 × 泥臭い新規開拓力</h3>
-              <p class="value-card__note">清掃事業0→1・大手不動産3社への提案営業</p>
+              <p class="value-card__note">清掃0→1と大手不動産への提案</p>
             </div>
           </article>
         </div>
@@ -202,51 +250,51 @@
               <figure class="phase__visual"><img src="assets/images/matsumaru/matsumaru_01_chef_portrait.jpg" alt="松丸産直デパートの撮影" width="1000" height="1500" loading="lazy"></figure>
               <p class="phase__year num">2024–現在</p>
               <h3 class="phase__title">松丸産直デパート<small>食品EC・マーケ全般</small></h3>
-              <ul class="phase__badges"><li>フォロワー<b class="num">9,872</b>名</li><li>LP到達率<b class="num">5</b>倍</li><li>AI<b class="num">89</b>%時短</li></ul>
-              <p class="phase__text">食品ECのマーケティングをほぼ1名で推進。Shopify移行からAI×SEOまで。</p>
+              <ul class="chips"><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="2" y="11" width="4" height="3"/><rect class="a" x="10" y="3" width="4" height="11"/><circle class="g" cx="12" cy="2.5" r="1.5"/></svg><span class="chip__label">LP到達率</span><span class="chip__val">0.33%<i class="chip__arrow">↗</i><b>1.59%</b></span><em class="chip__acc">約5倍</em></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="1" y="4" width="14" height="2.5"/><rect class="g" x="1" y="9.5" width="2.5" height="2.5"/></svg><span class="chip__label">SEO制作</span><span class="chip__val">3h<i class="chip__arrow">→</i><b>20m</b></span><em class="chip__acc">-89%</em></li></ul>
+              <p class="phase__text">食品ECのマーケをほぼ1名で一気通貫。</p>
               <a class="btn-detail" href="work-matsumaru.html">詳細を見る<span aria-hidden="true">→</span></a>
             </li>
             <li class="phase" data-phase="1">
               <figure class="phase__visual"><img src="assets/images/tdv/tdv_01_atelier.jpg" alt="Tailleur De Vie 提携アトリエ" width="1168" height="1556" loading="lazy"></figure>
               <p class="phase__year num">2024–2025</p>
               <h3 class="phase__title">Tailleur De Vie<small>オーダースーツ開業</small></h3>
-              <ul class="phase__badges"><li><b class="num">30</b>万円セット × 月<b class="num">3</b>名安定販売</li></ul>
-              <p class="phase__text">仕入れ構築から開業。LP・広告と訪問営業を組み合わせ安定販売。</p>
+              <ul class="chips"><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><circle class="o" cx="3" cy="8" r="2"/><path class="ln" d="M5.5 8h5"/><circle class="g" cx="13" cy="8" r="2.5"/></svg><span class="chip__val">単発広告獲得<i class="chip__arrow">→</i><b>30万円 × 月3名</b></span><em class="chip__acc">月商約90万円</em></li></ul>
+              <p class="phase__text">仕入れ構築から開業し、訪問営業で安定化。</p>
               <a class="btn-detail" href="work-tdv.html">詳細を見る<span aria-hidden="true">→</span></a>
             </li>
             <li class="phase" data-phase="2">
-              <div class="phase__visual phase__visual--type">
+              <div class="phase__visual phase__visual--type" aria-hidden="true">
                 <p class="type-card__label num">ASPLEAD Inc.</p>
                 <p class="type-card__big"><small>営業利益率</small><span class="num">35</span><small>%</small></p>
                 <p class="type-card__sub">大手不動産3社担当</p>
               </div>
               <p class="phase__year num">2023–2024</p>
               <h3 class="phase__title">ASPLEAD株式会社<small>不動産向け法人営業・施工管理</small></h3>
-              <ul class="phase__badges"><li>営業利益率<b class="num">35</b>%</li><li>大手不動産<b class="num">3</b>社担当</li></ul>
-              <p class="phase__text">一都三県の不動産会社へ新規開拓・企画提案・施工管理を兼務。</p>
+              <ul class="chips"><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="1" y="9.5" width="7" height="2.5"/><rect class="a" x="1" y="4" width="14" height="2.5"/></svg><span class="chip__label">営業利益率</span><span class="chip__val"><b>35%</b></span><em class="chip__acc">目標達成率100%維持</em></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="2" y="11" width="4" height="3"/><rect class="a" x="10" y="3" width="4" height="11"/><circle class="g" cx="12" cy="2.5" r="1.5"/></svg><span class="chip__val">大手不動産<b>3</b>社担当</span></li></ul>
+              <p class="phase__text">不動産会社への新規開拓・企画提案・施工管理。</p>
             </li>
             <li class="phase" data-phase="3">
               <figure class="phase__visual"><img src="assets/images/bondlove/bondlove_01.jpg" alt="Bond Love Instagram投稿" width="1440" height="1800" loading="lazy"></figure>
               <p class="phase__year num">2022–2023</p>
               <h3 class="phase__title">株式会社Bond Love ＆ 清掃事業0→1<small>ジュエリーSNS運用・新規事業立ち上げ</small></h3>
-              <ul class="phase__badges"><li>リーチ<b class="num">15</b>倍・雑誌LOALO掲載</li><li>清掃 年商<b class="num">1,452</b>万円</li></ul>
-              <p class="phase__text">高単価ジュエリーのSNSを刷新。清掃事業は大手3社と提携。</p>
+              <ul class="chips"><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><circle class="o" cx="3" cy="8" r="2"/><path class="ln" d="M5.5 8h5"/><circle class="g" cx="13" cy="8" r="2.5"/></svg><span class="chip__label">来店予約</span><span class="chip__val">0<i class="chip__arrow">→</i><b>月1〜3件</b></span></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="2" y="11" width="4" height="3"/><rect class="a" x="10" y="3" width="4" height="11"/><circle class="g" cx="12" cy="2.5" r="1.5"/></svg><span class="chip__label">リーチ</span><span class="chip__val"></span><em class="chip__acc">15倍</em></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><circle class="o" cx="3" cy="8" r="2"/><path class="ln" d="M5.5 8h5"/><circle class="g" cx="13" cy="8" r="2.5"/></svg><span class="chip__val">雑誌<b>LOALO</b>掲載</span></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><circle class="o" cx="3" cy="8" r="2"/><path class="ln" d="M5.5 8h5"/><circle class="g" cx="13" cy="8" r="2.5"/></svg><span class="chip__label">清掃 0→1</span><span class="chip__val">年商<b>1,452万円</b></span></li></ul>
+              <p class="phase__text">ジュエリーSNSの刷新と、清掃事業の0→1。</p>
               <a class="btn-detail" href="work-bondlove.html">Bond Love詳細を見る<span aria-hidden="true">→</span></a>
             </li>
             <li class="phase" data-phase="4">
               <figure class="phase__visual"><img src="assets/images/catering/main/catering_main_01_plating.jpg" alt="出張料理の盛り付け" width="1477" height="1108" loading="lazy"></figure>
               <p class="phase__year num">2021–2022</p>
               <h3 class="phase__title">出張料理 自社運営 ＆ スクール営業代行<small>個人事業主</small></h3>
-              <ul class="phase__badges"><li>月間予約<b class="num">5</b>倍</li><li>営業目標<b class="num">200</b>%達成</li></ul>
-              <p class="phase__text">自社チャネルで媒体依存を脱却。法人VIPレセプションも担当。</p>
+              <ul class="chips"><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="2" y="11" width="4" height="3"/><rect class="a" x="10" y="3" width="4" height="11"/><circle class="g" cx="12" cy="2.5" r="1.5"/></svg><span class="chip__label">月間予約</span><span class="chip__val">4件<i class="chip__arrow">↗</i><b>20件</b></span><em class="chip__acc">5倍</em></li><li class="chip"><svg class="chip__icon" viewBox="0 0 16 16" aria-hidden="true"><rect class="b" x="1" y="9.5" width="7" height="2.5"/><rect class="a" x="1" y="4" width="14" height="2.5"/></svg><span class="chip__label">スクール営業</span><span class="chip__val">目標330万円に対し<b>660万円</b></span><em class="chip__acc">達成率200%</em></li></ul>
+              <p class="phase__text">自社チャネル化で媒体依存を脱却。</p>
               <a class="btn-detail" href="work-catering.html">出張料理の詳細を見る<span aria-hidden="true">→</span></a>
             </li>
             <li class="phase" data-phase="5">
               <figure class="phase__visual"><img src="assets/images/catering/main/catering_main_02_chef.jpg" alt="シェフとしての中嶋 浩希" width="1108" height="1478" loading="lazy"></figure>
               <p class="phase__year num">2018–2021</p>
               <h3 class="phase__title">仏一つ星「La Rotonde」〜国内一つ星「CHEZ OLIVIER」<small>料理人・サービス</small></h3>
-              <ul class="phase__badges"><li>渡仏・魚部門担当</li><li>現場マニュアル標準化</li></ul>
-              <p class="phase__text">辻調グループ仏校を経て渡仏。帰国後は高単価接客と業務標準化。</p>
+              <ul class="chips"><li class="chip"><span class="chip__val">渡仏・魚部門担当</span></li><li class="chip"><span class="chip__val">現場マニュアル標準化</span></li></ul>
+              <p class="phase__text">渡仏修業を経て、高単価接客と業務標準化。</p>
             </li>
           </ol>
         </div>

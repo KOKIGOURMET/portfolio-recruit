@@ -208,21 +208,66 @@
       .from(heroItems, { y: 28, opacity: 0, stagger: 0.08, duration: 0.9 }, '-=0.9');
   }
 
-  /* 数値カウントアップ */
-  document.querySelectorAll('[data-count]').forEach((el, i) => {
+  /* 数値カウントアップ（画面に入ったタイミングで開始） */
+  document.querySelectorAll('[data-count]').forEach((el) => {
     const target = Number(el.dataset.count);
     const useComma = el.textContent.includes(',');
     const obj = { v: 0 };
     gsap.to(obj, {
       v: target,
       duration: 1.6,
-      delay: 0.8 + i * 0.08,
       ease: 'power2.out',
+      scrollTrigger: { trigger: el, start: 'top 90%', once: true },
       onUpdate: () => {
         const n = Math.round(obj.v);
         el.textContent = useComma ? n.toLocaleString('ja-JP') : String(n);
       },
     });
+  });
+
+  /* 指標ビジュアル：バーが伸びる・縦棒が下から立つ・折れ線が左から描かれる */
+  gsap.utils.toArray('[data-metric]').forEach((metric) => {
+    const tl = gsap.timeline({
+      defaults: { ease: 'power3.out' },
+      scrollTrigger: { trigger: metric, start: 'top 85%', once: true },
+    });
+    tl.from(metric, { y: 24, opacity: 0, duration: 0.8 });
+
+    // ① 水平バー
+    const hbars = metric.querySelectorAll('.m-hbar__track i');
+    if (hbars.length) tl.from(hbars, { scaleX: 0, duration: 1.1, stagger: 0.25 }, 0.3);
+
+    // ② 縦棒
+    const vbars = metric.querySelectorAll('.m-vbar__bar');
+    if (vbars.length) {
+      tl.from(vbars, { scaleY: 0, duration: 1, stagger: 0.25 }, 0.3)
+        .from(metric.querySelectorAll('.m-vbar__val, .m-vbar__arrow'), { opacity: 0, y: 6, duration: 0.5, stagger: 0.15 }, 0.9);
+    }
+
+    // ③ 折れ線（pathLength=1 の破線オフセットで左から描画）
+    const line = metric.querySelector('.m-spark__line');
+    if (line) {
+      tl.fromTo(line, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.4, ease: 'power2.inOut' }, 0.3)
+        .from(metric.querySelector('.m-spark__area'), { opacity: 0, duration: 0.8 }, 1.1)
+        .from(metric.querySelectorAll('.m-spark__pt'), { scale: 0, transformOrigin: '50% 50%', duration: 0.4, stagger: 0.2 }, 0.5);
+    }
+
+    // ④ ステップ
+    const links = metric.querySelectorAll('.m-step__link');
+    if (links.length) {
+      tl.from(metric.querySelectorAll('.m-step__node'), { opacity: 0, duration: 0.5, stagger: 0.35 }, 0.3)
+        .from(links, { scaleX: 0, duration: 0.7, stagger: 0.35 }, 0.45);
+    }
+
+    // ⑤ 構成比・ドット・ユニット・バッジ
+    const share = metric.querySelector('.m-share__bar i');
+    if (share) tl.from(share, { scaleX: 0, duration: 1.1 }, 0.3);
+    const dots = metric.querySelectorAll('.m-dots i');
+    if (dots.length) tl.from(dots, { scale: 0, duration: 0.3, stagger: 0.06 }, 0.8);
+    const unitEls = metric.querySelectorAll('.m-units > span');
+    if (unitEls.length) tl.from(unitEls, { opacity: 0, y: 10, duration: 0.5, stagger: 0.12 }, 0.3);
+    const seal = metric.querySelector('.m-seal');
+    if (seal) tl.from(seal, { opacity: 0, scale: 0.92, duration: 0.8 }, 0.3);
   });
 
   /* 汎用フェードイン */
@@ -249,7 +294,7 @@
 
   /* 経歴フェーズ（PC）：カードの登場 */
   phases.forEach((phase) => {
-    gsap.from(phase.querySelectorAll('.phase__year, .phase__title, .phase__badges, .phase__text, .btn-detail'), {
+    gsap.from(phase.querySelectorAll('.phase__year, .phase__title, .chips, .phase__text, .btn-detail'), {
       y: 20,
       opacity: 0,
       stagger: 0.06,
