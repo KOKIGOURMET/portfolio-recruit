@@ -1271,3 +1271,15 @@ body.is-locked { overflow: hidden; }
   .m-units__op { padding-inline: 0; }
   .m-step__node { max-width: 6.5rem; }
 }
+
+/* ---------- Phase 5：タブレット幅の最終調整 ---------- */
+@media (max-width: 1023px) and (min-width: 600px) {
+  /* 成果サマリー5枚：2列で最後の1枚を全幅に */
+  .results .metrics-grid--5 > :last-child { grid-column: 1 / -1 !important; }
+}
+@media (max-width: 899px) and (min-width: 768px) {
+  .issue-grid { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; }
+  .issue { display: grid; grid-template-columns: 48px 1fr; column-gap: 1.25rem; text-align: left; padding: 1.25rem 1.5rem; }
+  .issue__icon { grid-row: span 3; align-self: center; }
+  .issue__no { margin-top: 0; }
+}

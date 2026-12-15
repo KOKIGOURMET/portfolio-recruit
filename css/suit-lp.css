@@ -291,3 +291,6 @@ body.is-locked { overflow: hidden; }
   .lightbox__prev { left: calc(50% - 3.5rem); }
   .lightbox__next { right: calc(50% - 3.5rem); }
 }
+
+/* ---------- Phase 5：タブレット・SPではスクロール表示を非表示（サブコピーとの重なり防止） ---------- */
+@media (max-width: 899px) { .lp-scroll { display: none; } }

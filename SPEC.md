@@ -5,6 +5,7 @@
 - **役割**：実績の提示に加え、本サイト自体を「生成AI（Claude Code）活用力・Web実装力・Git運用力」のスキル証明とする
 - **公開環境**：GitHub Pages（ビルド不要の静的サイト）
 - **SEO制御（必須）**：全HTMLファイルの `<head>` に `<meta name="robots" content="noindex, nofollow">` を必ず記載する
+- **メタ情報**：各ページの `<title>` と `<meta name="description">` はページ内容に合った自然な日本語とし、全ページに SVG ファビコンを設定する
 
 ## 2. デザイン・技術仕様
 - **コンセプト**：「Editorial Luxury × Tech」（ミシュラン・ジュエリー・オーダースーツの審美眼 × データ・生成AIの知性）
@@ -35,6 +36,8 @@
 - `css/suit-lp.css`：リメイクLP用スタイル
 - `js/main.js`：GSAPアニメーション・Sticky連動・タブ切替・ライトボックス（画像拡大）
 - `assets/images/`：事前配置済みの画像素材（全57枚）
+- `assets/favicon.svg`：ファビコン（濃紺 `#121926` に白の「KN」・ゴールドの細枠）
+- `README.md`：リポジトリの概要・技術構成・開発手法（GitHub閲覧者向け）
 
 ## 4. ページ構成とコンテンツ仕様
 
@@ -200,4 +203,4 @@
 2. **Phase 2**：Worksセクション（4案件のコンテンツ・メタ情報バー・課題→結果フォーマット・画像ギャラリー・タブ切替）
 3. **Phase 3**：Skills / About This Site / Footer・GSAP ScrollTriggerアニメーション・画像ライトボックス実装、5ステップLP構成へのアップデート、およびトップLP＋実績詳細4ページ構成への全面リファクタリング（文字量70%削減・Sticky ビジュアル連動）
 4. **Phase 4**：`suit-lp.html`（Tailleur De Vie リメイクLP）の実装と相互リンク接続
-5. **Phase 5**：レスポンシブ最終調整・全ページの `noindex, nofollow` 確認・画像パス検証
+5. **Phase 5**：レスポンシブ最終調整（1440 / 768 / 375px）・全ページの `noindex, nofollow` とメタ情報の確認・SVGファビコン設定・画像パス（大文字小文字含む）とリンクの検証・README.md 整備
