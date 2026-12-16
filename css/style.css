@@ -1215,3 +1215,7 @@ body.is-locked { overflow: hidden; }
   /* 成果サマリー5枚：2列で最後の1枚を全幅に */
   .results .metrics-grid--5 > :last-child { grid-column: 1 / -1 !important; }
 }
+
+/* ---------- 2ショット写真（La Rotonde）：お二人の上半身・表情を主役に ---------- */
+.stage-item img.focus-duo { object-position: center 30%; }
+.phase__visual img.focus-duo { object-position: center 19%; }

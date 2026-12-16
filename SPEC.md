@@ -35,7 +35,8 @@
 - `css/style.css`：トップLP＋実績詳細ページ共通スタイル
 - `css/suit-lp.css`：リメイクLP用スタイル
 - `js/main.js`：GSAPアニメーション・Sticky連動・タブ切替・ライトボックス（画像拡大）
-- `assets/images/`：事前配置済みの画像素材（全57枚）
+- `assets/images/`：画像素材（全58枚。事前配置57枚＋`profile/la_rotonde_chef.jpg`）
+  - `catering/main/catering_main_02_chef.jpg` は出張料理サービス（自社運営）の宣材写真として `work-catering.html` で使用
 - `assets/favicon.svg`：ファビコン（濃紺 `#121926` に白の「KN」・ゴールドの細枠）
 - `README.md`：リポジトリの概要・技術構成・開発手法（GitHub閲覧者向け）
 
@@ -82,7 +83,7 @@
   3. `2023–2024` ASPLEAD株式会社（不動産向け法人営業・施工管理）｜ダークタイポグラフィカード（営業利益率 35% / 大手不動産3社担当）｜要約1行のみ
   4. `2022–2023` 株式会社Bond Love ＆ 清掃事業0→1｜`bondlove_01.jpg`｜リーチ15倍・雑誌LOALO掲載 / 清掃 年商1,452万円｜`Bond Love詳細を見る →`（`work-bondlove.html`）
   5. `2021–2022` 出張料理 自社運営 ＆ スクール営業代行｜`catering_main_01_plating.jpg`｜月間予約5倍 / 営業目標200%達成｜`出張料理の詳細を見る →`（`work-catering.html`）
-  6. `2018–2021` 仏一つ星「La Rotonde」〜国内一つ星「CHEZ OLIVIER」｜`catering_main_02_chef.jpg`｜渡仏・魚部門担当 / 現場マニュアル標準化｜要約1行のみ
+  6. `2018–2021` 仏一つ星「La Rotonde」〜国内一つ星「CHEZ OLIVIER」｜`profile/la_rotonde_chef.jpg`（La Rotonde シェフとの2ショット）｜渡仏・魚部門担当 / 現場マニュアル標準化｜要約1行のみ
 
 #### Profile, Skills & Closing
 - Profile & Skills（白背景・2カラム）：
