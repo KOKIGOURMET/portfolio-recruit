@@ -196,7 +196,7 @@
   2. Craftsmanship：縫製工場・生地メーカーとの直接提携と採寸研修＋写真4枚（`tdv_01`〜`tdv_04`）
   3. Lineup & Order Shoes：オーダースーツ（¥39,800〜400,000）・オーダーシャツ（セット提案）・パティーヌ・オーダーシューズ＋写真3枚（`tdv_05`〜`tdv_07`）
   4. Client Archive：新宿・六本木エリアの接客・サービス業のお客様への納品事例2枚（`tdv_08`〜`tdv_09`）
-  5. Footer：実績詳細・トップへ戻るボタン＋リメイク版である旨と `noindex` の注記
+  5. Footer：実績詳細・トップへ戻るボタン＋リメイク版である旨の注記＋`© KOKI NAKAJIMA — Private Portfolio`（head内の noindex は維持）
 - **機能**：全写真をクリックでライトボックス拡大、GSAP ScrollTrigger のフェードイン演出（`js/main.js` を共通利用）
 
 ## 6. 開発・Git運用ルール（Claude Code向け）
