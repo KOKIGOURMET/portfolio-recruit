@@ -92,7 +92,7 @@
     - 生成AI・開発：ChatGPT / Claude / Gemini / Claude Code / VS Code / WordPress / HTML・CSS / JavaScript / PHP / Ruby on Rails（基礎）
     - 写真・動画・デザイン：Photoshop / Lightroom / DaVinci Resolve / Canva
 - Closing Band（濃紺）：見出し（明朝体）`事業の「次の一手」を、戦略から現場実装まで。` ＋ 面接案内（履歴書・職務経歴書記載の連絡先よりご連絡ください）
-- Footer：ロゴ・`© KOKI NAKAJIMA — Private Portfolio`・ページトップ導線（全ページ共通。`suit-lp.html` は独自フッターを維持）
+- Footer：ロゴ・`© KOKI NAKAJIMA — Private Portfolio`・ページトップ導線（全6ページで表記を統一。`suit-lp.html` はダークデザインのフッター内で同表記）
 
 ### 4-2. 実績詳細ページ（共通テンプレート）
 - **共通構成**（見出しは明朝体、配色・1px罫線・角丸0px・フッター表記はトップと統一）：
