@@ -1219,3 +1219,18 @@ body.is-locked { overflow: hidden; }
 /* ---------- 2ショット写真（La Rotonde）：お二人の上半身・表情を主役に ---------- */
 .stage-item img.focus-duo { object-position: center 30%; }
 .phase__visual img.focus-duo { object-position: center 19%; }
+
+/* 6-card metrics grid (work-matsumaru.html) */
+.metrics-grid--6 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 1024px) {
+  .metrics-grid--6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .metrics-grid--6 {
+    grid-template-columns: 1fr;
+  }
+}
