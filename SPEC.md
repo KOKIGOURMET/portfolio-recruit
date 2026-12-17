@@ -35,7 +35,7 @@
 - `css/style.css`：トップLP＋実績詳細ページ共通スタイル
 - `css/suit-lp.css`：リメイクLP用スタイル
 - `js/main.js`：GSAPアニメーション・Sticky連動・タブ切替・ライトボックス（画像拡大）
-- `assets/images/`：画像素材（全58枚。事前配置57枚＋`profile/la_rotonde_chef.jpg`）
+- `assets/images/`：画像素材（全59枚。事前配置57枚＋`profile/la_rotonde_chef.jpg`＋`tdv/tdv_10_suit_hero.jpg`）
   - `catering/main/catering_main_02_chef.jpg` は出張料理サービス（自社運営）の宣材写真として `work-catering.html` で使用
 - `assets/favicon.svg`：ファビコン（濃紺 `#121926` に白の「KN」・ゴールドの細枠）
 - `README.md`：リポジトリの概要・技術構成・開発手法（GitHub閲覧者向け）
